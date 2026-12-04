@@ -1,2 +1,2 @@
-# Comp30024_assignment
+# Cascade-gameplaying-bot
 Search algorithm for the game Cascade
